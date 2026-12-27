@@ -2,13 +2,20 @@ THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
 ============================================================
 
 Project: niobium-client-fog-starter-kit
-Generated: 2026-07-24
+Generated: 2026-12-27
 Tool: SCANOSS (snippet detection with License dataset)
-Components: 0
+Components: 1
 
 This file lists all third-party software components detected
 in this repository, along with their licenses and copyright
 notices as required by those licenses.
+
+------------------------------------------------------------
+
+WARNING: The following component(s) have no license information.
+These require manual review to determine licensing terms.
+
+  - zlib (https://zlib.net/)
 
 ------------------------------------------------------------
 
@@ -19,6 +26,11 @@ LICENSE SUMMARY
 ------------------------------------------------------------
 
 COMPONENT ATTRIBUTIONS
+
+  zlib
+  Source: https://zlib.net/
+  PURL: pkg:github/madler/zlib
+  License: UNKNOWN — requires manual review
 
 ------------------------------------------------------------
 
